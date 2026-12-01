@@ -18,7 +18,7 @@
     <text x="448" y="84" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">3</text>
     <circle cx="34" cy="109" r="4" fill="#ff7ad9"/>
     <text x="48" y="114" font-size="15" fill="#e9d5ff">Commits (last year)</text>
-    <text x="448" y="114" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">29</text>
+    <text x="448" y="114" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">28</text>
     <circle cx="34" cy="139" r="4" fill="#ff7ad9"/>
     <text x="48" y="144" font-size="15" fill="#e9d5ff">Pull Requests</text>
     <text x="448" y="144" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">0</text>
@@ -27,6 +27,6 @@
     <text x="448" y="174" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">12</text>
     <circle cx="34" cy="199" r="4" fill="#ff7ad9"/>
     <text x="48" y="204" font-size="15" fill="#e9d5ff">Contributions (last year)</text>
-    <text x="448" y="204" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">33</text>
+    <text x="448" y="204" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">32</text>
   </g>
 </svg>
