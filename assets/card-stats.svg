@@ -24,7 +24,7 @@
     <text x="448" y="144" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">0</text>
     <circle cx="34" cy="169" r="4" fill="#ff7ad9"/>
     <text x="48" y="174" font-size="15" fill="#e9d5ff">Active Days (last year)</text>
-    <text x="448" y="174" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">12</text>
+    <text x="448" y="174" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">11</text>
     <circle cx="34" cy="199" r="4" fill="#ff7ad9"/>
     <text x="48" y="204" font-size="15" fill="#e9d5ff">Contributions (last year)</text>
     <text x="448" y="204" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">32</text>
